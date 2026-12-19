@@ -1,0 +1,40 @@
+# runtime logs + edge buffer database
+run/
+firmware/node_b/run/
+
+# Arduino / build artifacts
+build/
+build_b/
+**/build/
+**/build_b/
+*.o
+*.a
+*.d
+*.elf
+*.bin
+*.map
+*.merged
+*.merged.bin
+*.partitions.bin
+*.bootloader.bin
+*.libsdetect.d
+compile_commands.json
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+firmware/**/config_secrets.h
+
+# opencode local config
+.opencode/
+session-*.md
